@@ -16,7 +16,7 @@ jj new main
 jj describe --message 'deploy to github pages'
 jj bookmark track gh-pages &> /dev/null
 jj abandon --retain-bookmarks gh-pages
-jj bookmark move gh-pages --to @ --allow-backwards
+jj bookmark move gh-pages --to @
 jj git push --bookmark gh-pages
 jj new main
 jj bookmark forget gh-pages
